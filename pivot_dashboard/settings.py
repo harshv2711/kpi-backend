@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     "django_filters",
     "corsheaders",
     "api",
+    "users",
 ]
 
 MIDDLEWARE = [
